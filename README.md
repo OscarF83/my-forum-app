@@ -21,3 +21,7 @@ My goal is to consolidate the knowledge learned during the course
 - Improved user creation with email validation without admin user intervention
 - Implement roles properly by adding role type in the database in the users table
 - Add more features to the admin role such as: Deleting messages and forums from the database directly from the web, etc.
+
+## Update
+
+- Node 26 in Vercel deployement
